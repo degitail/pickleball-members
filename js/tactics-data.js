@@ -2,6 +2,40 @@
 // 図解は assets/tactics/ に SVG ファイルを置き、image にそのパスを書きます。
 export const TACTICS_ISSUES = [
   {
+    vol: 6,
+    date: "2026-11-29",
+    title: "今週のピックルボール戦術 3選（Vol.6）",
+    items: [
+      {
+        title: "1. サーブでポイントを取る",
+        image: "assets/tactics/vol6-01.svg",
+        imageAlt: "図解：サーブの狙いどころ（深いバックハンド隅・体・ワイド）のコート図",
+        body: "サーブは自分だけが完全にコントロールできる唯一のショットです。真ん中への平凡なサーブは、相手に楽なリターンを許してしまいます。深いバックハンド隅へのトップスピンサーブは相手を伸ばして浮かせ、弱いリターンを引き出します。体へのサーブやワイドへのサーブも混ぜて、場所・スピン・速さを変えることが武器になります。",
+        point: "実戦メモ：まず深いサーブを基本に、時々ワイドや体へを混ぜて相手の予測を外します。",
+        sourceLabel: "The Dink「How to Win Points Off Your Pickleball Serve」",
+        sourceUrl: "https://www.thedinkpickleball.com/how-to-win-points-off-your-pickleball-serve/",
+      },
+      {
+        title: "2. 深いサーブには深いリターンで返す",
+        image: "assets/tactics/vol6-02.svg",
+        imageAlt: "図解：深いサーブに対して下がって構え、深く返すリターンのコート図",
+        body: "深いサーブにはベースラインの2〜3フィート後ろに下がって構え、前へ踏み込みながら返します。狙いはクロスコートで深く、相手のバックハンド隅へ。力ではなく高さと弧を足すことで、キッチンへ進む時間を稼げます。深いリターン後のラリー勝率は約70%というデータもあります。",
+        point: "実戦メモ：下がって構えるのが第一歩。浅いリターンは相手のサードショット・ドライブを招きます。",
+        sourceLabel: "The Dink「Pickleball Deep Serve Strategy: Beat a Deep-Serving Team」",
+        sourceUrl: "https://www.thedinkpickleball.com/pickleball-deep-serve-strategy-beat-a-deep-serving-team/",
+      },
+      {
+        title: "3. バックハンドボレーは3種類を使い分ける",
+        image: "assets/tactics/vol6-03.svg",
+        imageAlt: "図解：バックハンドボレーのパンチ／ロール／フリックのコート図",
+        body: "バックハンドのボレーは「パンチ」「ロール」「フリック」の3つで、構えも使い方も別物です。パンチは最も安全でコントロール重視、ロールはトップスピンをかけて相手の足元へ沈める中間的な攻撃、フリックは少し浮いたディンクを手首のスナップで一気に仕留めます。同じ打ち方をしていると読まれるので、場面で使い分けるのがコツです。",
+        point: "実戦メモ：基本はパンチで安定させ、浮いたらフリック。ロールは相手を前に詰まらせたい時に。",
+        sourceLabel: "The Dink「Punch, Flick & Roll: A Complete Pickleball Volley Guide」",
+        sourceUrl: "https://www.thedinkpickleball.com/punch-flick-roll-a-complete-pickleball-volley-guide/",
+      },
+    ],
+  },
+  {
     vol: 5,
     date: "2026-11-22",
     title: "今週のピックルボール戦術 3選（Vol.5）",
