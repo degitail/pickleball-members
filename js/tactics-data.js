@@ -2,6 +2,40 @@
 // 図解は assets/tactics/ に SVG ファイルを置き、image にそのパスを書きます。
 export const TACTICS_ISSUES = [
   {
+    vol: 7,
+    date: "2026-12-06",
+    title: "今週のピックルボール戦術 3選（Vol.7）",
+    items: [
+      {
+        title: "1. バンガー対策：強打には強打で返さない",
+        image: "assets/tactics/vol7-01.svg",
+        imageAlt: "図解：強打をブロックしてキッチンへ落とすバンガー対策のコート図",
+        body: "何でもかんでも強く打ってくる相手（バンガー）には、同じ強さで打ち返すのではなく、相手の勢いを吸収してキッチンへ柔らかく落とす「リセットブロック」が最も効きます。グリップはゆるめ、振りはなし、パドルの面を少し開いて相手の力を利用するのがコツです。真ん中へ返すだけだと同じ球を繰り返し打たれてしまうので、鋭いクロスコートやライン際への角度のある返球で相手を動かし、リズムを崩しましょう。相手の球は毎回同じパターンなので、読める相手ほど対処しやすいのがバンガーです。",
+        point: "実戦メモ：ブロックで落としたら、次は角度のある返球で相手をコートの外へ動かします。",
+        sourceLabel: "The Dink「How to Counter a Banger in Pickleball: 3 Simple Strategies」",
+        sourceUrl: "https://www.thedinkpickleball.com/how-to-counter-a-banger-in-pickleball-3-simple-strategies/",
+      },
+      {
+        title: "2. 弱い選手だけを狙うのは逆効果",
+        image: "assets/tactics/vol7-02.svg",
+        imageAlt: "図解：両選手に配球して空いたスペースを突くコート図",
+        body: "ダブルスで弱い選手ばかりを狙うのは、実はよくあるミスです。強い選手が真ん中へ寄ってきて、弱い選手の代わりにほとんどの球を処理し始めるからです。対策は、両選手に半分ずつ球を配ること。まず強い選手へ数球打って動かし、強い選手が空けた後ろのスペースへ球を送り、強い選手が伸びきったところで弱い選手を狙います。狙う相手を固定するのではなく、その瞬間に一番準備ができていない選手を狙うのが正解です。",
+        point: "実戦メモ：「誰を狙うか」ではなく「どこが空いているか」で選ぶと、配球が自然にばらけます。",
+        sourceLabel: "The Dink「Stop Targeting the Weaker Player in Pickleball」",
+        sourceUrl: "https://www.thedinkpickleball.com/stop-targeting-the-weaker-player-in-pickleball/",
+      },
+      {
+        title: "3. ダブルスの声かけ：6つの言葉で迷いを消す",
+        image: "assets/tactics/vol7-03.svg",
+        imageAlt: "図解：ダブルスの声かけ6つの言葉のコート図",
+        body: "ダブルスの失点の多くは、技術ではなく「誰が取るか」の迷いから生まれます。解決策は、試合前に決めておく短い声かけのセット。「Mine（自分が取る）」「You（あなたが取って）」「Switch（入れ替わる）」「Stay（そのまま）」「Bounce（ワンバウンドさせて）」「Out（アウト）」の6つだけです。声かけは早く、短く、はっきりと。ポイントの合間に直すのは1つだけに絞ると、次のラリーにすぐ活かせます。",
+        point: "実戦メモ：まずは Mine と You の2つだけでも効果があります。慣れたら6つに広げます。",
+        sourceLabel: "PickleTip「Pickleball Doubles Communication: Calls and Signals」",
+        sourceUrl: "https://www.pickletip.com/pickleball-doubles-communication/",
+      },
+    ],
+  },
+  {
     vol: 6,
     date: "2026-11-29",
     title: "今週のピックルボール戦術 3選（Vol.6）",
