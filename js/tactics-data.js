@@ -2,6 +2,40 @@
 // 図解は assets/tactics/ に SVG ファイルを置き、image にそのパスを書きます。
 export const TACTICS_ISSUES = [
   {
+    vol: 8,
+    date: "2026-12-13",
+    title: "今週のピックルボール戦術 3選（Vol.8）",
+    items: [
+      {
+        title: "1. チキンウィング狙い：脇腹から脇の下の「迷う場所」を突く",
+        image: "assets/tactics/vol8-01.svg",
+        imageAlt: "図解：相手のパドル側の腰から脇の下を狙うチキンウィングのコート図",
+        body: "相手のパドル側の腰〜脇腹〜脇の下は、フォアで取るかバックで取るか迷う「チキンウィング」と呼ばれる弱点です。肘が上がって窮屈な形になるため、返球が浮きやすくなります。狙う高さは自分の打点に合わせるのがコツで、低い球なら腰、ネットより上なら脇の下へ。力は6〜7割で十分で、1球目で決め切るより、浮いた2球目を叩く準備をしておきましょう。",
+        point: "実戦メモ：顔ではなく「肩のポケット」を狙う意識で。左利きの相手は狙いが左右逆になります。",
+        sourceLabel: "Pickleball Union「How to target the chicken wing in pickleball」",
+        sourceUrl: "https://pickleballunion.com/how-to-target-the-chicken-wing-in-pickleball/",
+      },
+      {
+        title: "2. ワイドディンク対策：クロスステップで真ん中へ返す",
+        image: "assets/tactics/vol8-02.svg",
+        imageAlt: "図解：キッチンラインからサイド際へ引っ張られ、真ん中へ返すコート図",
+        body: "ディンクの基本位置はキッチンラインのすぐ後ろです。サイドライン際へ引っ張り出されるワイドディンクは、その球自体より「次の球」で決められるのが怖いところ。足運びは小刻みなシャッフルではなく、内側の足を交差させるクロスステップで早く入り、返球はクロスではなくコートの真ん中へ柔らかく落とします。真ん中は相手の角度を消し、自分が元の位置へ戻る時間を稼げます。",
+        point: "実戦メモ：引っ張られたら「真ん中へ低く柔らかく」が合言葉。相方は真ん中をカバーに寄ります。",
+        sourceLabel: "Regan Family Pickleball「Wide Dink in Pickleball: The Simple Fix That Saves Rallies」",
+        sourceUrl: "https://reganfamilypickleball.com/wide-dink-in-pickleball/",
+      },
+      {
+        title: "3. オーバーヘッドは深く、ベースライン際へ",
+        image: "assets/tactics/vol8-03.svg",
+        imageAlt: "図解：オーバーヘッドをベースライン際へ深く落とすコート図",
+        body: "オーバーヘッド（スマッシュ）は力任せに叩きつけるより、ベースラインから90cm以内に落ちる深さで打つと、バウンド後に相手の頭上を跳ね越えて返球が難しくなります。逆にキッチン付近に浅く落ちると、相手にカウンターの餌食にされます。打点は体の少し前・一番高いところ、力は7割が目安です。深いロブは無理に叩かず、バウンドさせてから処理する判断も大切です。",
+        point: "実戦メモ：狙いは「相手の足元」か「深くベースライン際」。中途半端な浅さが一番危険です。",
+        sourceLabel: "Dinkrz「Pickleball Overhead Smash: How to Put Balls Away」",
+        sourceUrl: "https://dinkrz.com/pickleball-overhead-smash/",
+      },
+    ],
+  },
+  {
     vol: 7,
     date: "2026-12-06",
     title: "今週のピックルボール戦術 3選（Vol.7）",
