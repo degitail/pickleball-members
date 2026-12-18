@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>動画アップロード | ふわっと解析</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="brand">🏓 ふわっと解析</div>
+  <nav>
+    <a href="index.html">トップ</a>
+    <a href="dashboard.html">ダッシュボード</a>
+    <a href="match.html">試合レポート</a>
+    <a href="pairs.html">ペア分析</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2>試合動画をアップロード</h2>
+    <p class="muted">スマホでコート後方から撮ったダブルスの試合動画に対応しています。解析は非同期で、翌朝までにレポートが届きます。</p>
+    <form id="upload-form">
+      <label class="field">動画ファイル
+        <input type="file" accept="video/*" required>
+      </label>
+      <label class="field">撮影日
+        <input type="date" required>
+      </label>
+      <label class="field">会場
+        <select>
+          <option>ジップアリーナ岡山</option>
+          <option>百間川緑地テニスコート</option>
+          <option>障害者体育センター</option>
+          <option>その他</option>
+        </select>
+      </label>
+      <label class="field">チームA（2名）
+        <input type="text" placeholder="例: ケイ・ビリー" required>
+      </label>
+      <label class="field">チームB（2名）
+        <input type="text" placeholder="例: てる・まなか" required>
+      </label>
+      <label class="check">
+        <input type="checkbox" required>
+        <span>映っている参加者全員から、撮影と解析への同意を得ています</span>
+      </label>
+      <button class="btn" type="submit">アップロードして解析を依頼</button>
+      <p class="muted" id="result"></p>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>撮影のコツ</h2>
+    <p>コート後方の中央、少し高い位置からコート全体が入るように固定してください。アップロード後にコートの四隅をタップしてもらうと、着弾位置をメートル単位で測れるようになります。</p>
+  </section>
+</main>
+<footer class="site">ふわっと解析（試作）— アップロード先は未接続です</footer>
+<script>
+document.getElementById("upload-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  document.getElementById("result").textContent =
+    "試作のため、まだ送信されません。解析パイプライン接続後に有効化します。";
+});
+</script>
+</body>
+</html>

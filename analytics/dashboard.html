@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サークルダッシュボード | ふわっと解析</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="brand">🏓 ふわっと解析</div>
+  <nav>
+    <a href="index.html">トップ</a>
+    <a href="match.html">試合レポート</a>
+    <a href="pairs.html">ペア分析</a>
+    <a href="upload.html">動画アップロード</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2 id="circle-name"></h2>
+    <p class="muted" id="circle-month"></p>
+    <div class="kpi-row" id="kpis"></div>
+  </section>
+
+  <section class="card">
+    <h2>メンバー別サマリー</h2>
+    <table>
+      <thead><tr><th>メンバー</th><th>参加</th><th>勝率</th><th>ミス率</th><th>得意</th><th>課題</th></tr></thead>
+      <tbody id="members"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>次回の練習メニュー提案</h2>
+    <div id="plan"></div>
+    <p class="muted">メンバー全体の弱点データから自動生成しています。</p>
+  </section>
+</main>
+<footer class="site">ふわっと解析（試作）— 表示はサンプルデータです</footer>
+<script type="module">
+import { CIRCLE, MEMBERS, PRACTICE_PLAN } from "./js/sample-data.js";
+
+document.getElementById("circle-name").textContent = CIRCLE.name;
+document.getElementById("circle-month").textContent = `${CIRCLE.month}のサマリー`;
+document.getElementById("kpis").innerHTML = [
+  [CIRCLE.practices, "練習回数"],
+  [CIRCLE.matches, "解析試合数"],
+  [CIRCLE.members, "メンバー"],
+].map(([n, l]) => `<div class="kpi"><div class="num">${n}</div><div class="label">${l}</div></div>`).join("");
+
+document.getElementById("members").innerHTML = MEMBERS.map(m => `
+  <tr>
+    <td><strong>${m.name}</strong></td>
+    <td>${m.attendance}回</td>
+    <td>${m.winRate}%</td>
+    <td>${m.errorRate}%</td>
+    <td>${m.strength}</td>
+    <td><span class="badge">${m.weakness}</span></td>
+  </tr>`).join("");
+
+document.getElementById("plan").innerHTML = PRACTICE_PLAN.map((p, i) => `
+  <div class="rally">
+    <div class="t">${i + 1}</div>
+    <div><strong>${p.theme}</strong><br>
+    <span class="muted">理由: ${p.reason} ／ ドリル: ${p.drill}</span></div>
+  </div>`).join("");
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ペア分析 | ふわっと解析</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="brand">🏓 ふわっと解析</div>
+  <nav>
+    <a href="index.html">トップ</a>
+    <a href="dashboard.html">ダッシュボード</a>
+    <a href="match.html">試合レポート</a>
+    <a href="upload.html">動画アップロード</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2>ペア相性レポート</h2>
+    <p class="muted">真ん中カバー率＝センターの球を取りこぼさなかった割合。ポジション被り＝2人が同じ側に寄ってスペースが空いた割合。</p>
+    <table>
+      <thead><tr><th>ペア</th><th>試合数</th><th>勝率</th><th>真ん中カバー率</th><th>ポジション被り</th></tr></thead>
+      <tbody id="pairs"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>読み方</h2>
+    <p>真ん中カバー率が低く、ポジション被りが高いペアは「声かけ」と「真ん中は左側フォア優先」の約束事で改善しやすい組み合わせです。相性の良し悪しではなく、連携の約束事が足りているかを見る指標として使います。</p>
+  </section>
+</main>
+<footer class="site">ふわっと解析（試作）— 表示はサンプルデータです</footer>
+<script type="module">
+import { PAIRS } from "./js/sample-data.js";
+
+document.getElementById("pairs").innerHTML = PAIRS.map(p => `
+  <tr>
+    <td><strong>${p.a}・${p.b}</strong></td>
+    <td>${p.matches}</td>
+    <td>${p.winRate}%</td>
+    <td><div class="bar"><div style="width:${p.centerCover}%"></div></div>${p.centerCover}%</td>
+    <td>${p.overlap}%</td>
+  </tr>`).join("");
+</script>
+</body>
+</html>

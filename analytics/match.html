@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>試合レポート | ふわっと解析</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="brand">🏓 ふわっと解析</div>
+  <nav>
+    <a href="index.html">トップ</a>
+    <a href="dashboard.html">ダッシュボード</a>
+    <a href="pairs.html">ペア分析</a>
+    <a href="upload.html">動画アップロード</a>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h2 id="match-title"></h2>
+    <p class="muted" id="match-meta"></p>
+    <div class="video-box">▶ ラリーだけ連続再生（デッドタイム自動カット済み）<br>※試作のため動画は未接続</div>
+    <div class="kpi-row">
+      <div class="kpi"><div class="num" id="score"></div><div class="label">スコア</div></div>
+      <div class="kpi"><div class="num" id="rally-count"></div><div class="label">ラリー数</div></div>
+      <div class="kpi"><div class="num" id="avg-shots"></div><div class="label">平均ショット数</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>AIインサイト</h2>
+    <p>✅ <strong>GOOD:</strong> <span id="insight-good"></span></p>
+    <p>⚠️ <strong>課題:</strong> <span id="insight-issue"></span></p>
+  </section>
+
+  <section class="card">
+    <h2>ショット別スタッツ</h2>
+    <table>
+      <thead><tr><th>ショット</th><th>割合</th><th></th><th>成功率</th></tr></thead>
+      <tbody id="shots"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>ラリー一覧</h2>
+    <div id="rallies"></div>
+  </section>
+</main>
+<footer class="site">ふわっと解析（試作）— 表示はサンプルデータです</footer>
+<script type="module">
+import { MATCH } from "./js/sample-data.js";
+
+document.getElementById("match-title").textContent =
+  `${MATCH.teamA.join("・")} vs ${MATCH.teamB.join("・")}`;
+document.getElementById("match-meta").textContent = `${MATCH.date} ／ ${MATCH.venue}`;
+document.getElementById("score").textContent = MATCH.score;
+document.getElementById("rally-count").textContent = MATCH.rallies.length;
+document.getElementById("avg-shots").textContent =
+  (MATCH.rallies.reduce((s, r) => s + r.shots, 0) / MATCH.rallies.length).toFixed(1);
+document.getElementById("insight-good").textContent = MATCH.insight.good;
+document.getElementById("insight-issue").textContent = MATCH.insight.issue;
+
+document.getElementById("shots").innerHTML = MATCH.shotStats.map(s => `
+  <tr><td>${s.shot}</td><td>${s.rate}%</td>
+  <td><div class="bar"><div style="width:${s.success}%"></div></div></td>
+  <td>${s.success}%</td></tr>`).join("");
+
+document.getElementById("rallies").innerHTML = MATCH.rallies.map(r => `
+  <div class="rally">
+    <div class="t">${r.t}</div>
+    <div>${r.shots}ショット ／ 得点: チーム${r.winner} ／ 最後は${r.lastShot}<br>
+    <span class="muted">${r.note}</span></div>
+  </div>`).join("");
+</script>
+</body>
+</html>
